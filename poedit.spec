@@ -1,9 +1,9 @@
-%global wxver 3.2
+%global wxver 3.4
 
 Summary:	Gettext translation file editor
 Name:		poedit
 Version:	3.9.1
-Release:	4
+Release:	5
 License:	MIT
 Group:		Editors
 URL:		https://www.poedit.net
